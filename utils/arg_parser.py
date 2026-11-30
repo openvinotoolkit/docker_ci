@@ -467,7 +467,7 @@ def parse_args(name: str, description: str):  # noqa
 
         if not args.python:
             if args.os == "ubuntu22":
-                args.python = "python310"
+                args.python = "python311"
             else:
                 args.python = "python312"
 
