@@ -45,7 +45,7 @@ default_args: dict[str, Any] = {
         {
             'device': ['cpu', 'gpu', 'npu'],
             'dockerfile_name': 'openvino_cgn_dev_2022.1.0.dockerfile',
-            'python': 'python310',
+            'python': 'python311',
             'tags': ['ubuntu22_dev:2022.1.0', 'ubuntu22_dev:latest'],
             'image_json_path': pathlib.Path('image_data.json').absolute(),
             'install_type': 'copy',
@@ -63,7 +63,7 @@ default_args: dict[str, Any] = {
         {
             'device': ['cpu', 'gpu', 'npu'],
             'dockerfile_name': 'openvino_cgn_dev_2024.5.0.0.dockerfile',
-            'python': 'python310',
+            'python': 'python311',
             'tags': ['ubuntu22_dev:2024.5.0.0', 'ubuntu22_dev:latest'],
             'distribution': 'dev',
             'install_type': 'copy',
@@ -83,7 +83,7 @@ default_args: dict[str, Any] = {
         {
             'device': ['cpu', 'gpu', 'npu'],
             'dockerfile_name': 'openvino_cgn_dev_2024.5.0.0.dockerfile',
-            'python': 'python310',
+            'python': 'python311',
             'tags': ['ubuntu22_dev:2024.5.0.0', 'ubuntu22_dev:latest', 'ubuntu22_dev:2024.5.0.0_qqq'],
             'distribution': 'dev',
             'install_type': 'copy',
@@ -101,7 +101,7 @@ default_args: dict[str, Any] = {
         },
         {
             'device': ['cpu', 'gpu', 'npu'],
-            'python': 'python310',
+            'python': 'python311',
             'dockerfile_name': 'openvino_cgn_dev_2022.1.0.dockerfile',
             'tags': ['ubuntu22_dev:2022.1.0', 'ubuntu22_dev:latest'],
             'distribution': 'dev',
@@ -119,7 +119,7 @@ default_args: dict[str, Any] = {
         },
         {
             'device': ['cpu', 'gpu', 'npu'],
-            'python': 'python310',
+            'python': 'python311',
             'dockerfile_name': 'openvino_cgn_dev_2022.1.0.dockerfile',
             'tags': ['ubuntu22_dev:2022.1.0', 'ubuntu22_dev:latest'],
             'distribution': 'dev',
@@ -137,7 +137,7 @@ default_args: dict[str, Any] = {
         },
         {
             'device': ['cpu', 'gpu', 'npu'],
-            'python': 'python310',
+            'python': 'python311',
             'dockerfile_name': 'openvino_cgn_dev_2024.5.0.0.dev20240905.dockerfile',
             'tags': ['ubuntu22_dev:2024.5.0.0.dev20240905', 'ubuntu22_dev:latest'],
             'distribution': 'dev',
@@ -158,7 +158,7 @@ default_args: dict[str, Any] = {
         },
         {
             'device': ['cpu', 'gpu'],
-            'python': 'python310',
+            'python': 'python311',
             'dockerfile_name': 'openvino_cg_dev_2024.5.0.0.dockerfile',
             'tags': ['my_tag:latest'],
             'distribution': 'dev',
@@ -217,7 +217,7 @@ default_args: dict[str, Any] = {
         },
         {
             'device': ['cpu', 'gpu', 'npu'],
-            'python': 'python310',
+            'python': 'python311',
             'tags': ['ubuntu22_dev:2024.5.0.0', 'ubuntu22_dev:latest'],
             'dockerfile_name': 'openvino_cgn_dev_2024.5.0.0.dockerfile',
             'distribution': 'dev',
